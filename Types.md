@@ -30,5 +30,3 @@ type Post = {
   viewCount?: number;
   bookMark?: boolean;
 };
-
-`
