@@ -1,4 +1,4 @@
-`
+``
 type Comment = {
   id: number;
   author: User;
